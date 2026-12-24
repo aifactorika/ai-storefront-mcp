@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-storefront-demo": {
+      "url": "https://demo.mcp.aifactorika.com/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
