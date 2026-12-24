@@ -1,10 +1,14 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "com.aifactorika/ai-storefront-mcp",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aifactorika/ai-storefront-mcp",
   "title": "AI Storefront MCP",
-  "description": "Turn any Shopify, WooCommerce, Google Merchant XML, YML, JSON, or CSV catalog into a live commerce MCP server with /llms.txt, /stats AI-demand analytics, and lead capture at $0 merchant AI token cost.",
+  "description": "Turn any Shopify, WooCommerce, XML, YML, JSON, or CSV store catalog into a live commerce MCP server.",
   "version": "1.0.0",
   "websiteUrl": "https://aifactorika.com/en/mcp-saas/",
+  "repository": {
+    "url": "https://github.com/aifactorika/ai-storefront-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
