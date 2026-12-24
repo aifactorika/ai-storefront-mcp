@@ -1,5 +1,7 @@
 # AI Storefront MCP
 
+[![AI Storefront MCP connector](https://glama.ai/mcp/connectors/io.github.aifactorika/ai-storefront-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.aifactorika/ai-storefront-mcp)
+
 Turn any public **Shopify**, **WooCommerce**, **Google Merchant XML**, **YML**, **JSON**, or **CSV** product catalog into a live commerce **Model Context Protocol (MCP)** server, `/llms.txt`, OpenAPI 3.1 API, and `/stats` AI-demand analytics dashboard in 30 seconds - with **$0/mo in merchant AI token costs**.
 
 - **Cloud SaaS (14-day free trial, no card):** https://aifactorika.com/en/mcp-saas/
@@ -7,6 +9,8 @@ Turn any public **Shopify**, **WooCommerce**, **Google Merchant XML**, **YML**, 
 - **Live Public Demo MCP Endpoint:** `https://demo.mcp.aifactorika.com/mcp`
 - **Live Public Demo `/stats`:** https://demo.mcp.aifactorika.com/stats
 - **Live Public Demo `/llms.txt`:** https://demo.mcp.aifactorika.com/llms.txt
+- **Official MCP Registry:** `io.github.aifactorika/ai-storefront-mcp`
+- **Glama Connector (Rated A & MCP Inspector):** https://glama.ai/mcp/connectors/io.github.aifactorika/ai-storefront-mcp
 - **Self-Hosted On-Premise Docker Box:** https://aifactorika.com/en/boxes/
 
 ---
